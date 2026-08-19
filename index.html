@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>數產園遊會！行前手冊</title>
+    <style>
+        :root {
+            --primary: #1d3557;
+            --accent: #e63946;
+            --bg-light: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-main: #2b2d42;
+            --text-muted: #6c757d;
+            --mystic-purple: #2b1055;
+            --mystic-gold: #ffd700;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        body {
+            background-color: #eef2f5;
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 20px 10px;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Header / Cover Style */
+        .cover {
+            background: linear-gradient(135deg, #1d3557 0%, #457b9d 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .cover h1 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .cover .subtitle {
+            font-size: 1rem;
+            opacity: 0.85;
+            font-weight: 300;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 8px;
+        }
+
+        /* Info List */
+        .info-grid {
+            display: grid;
+            gap: 12px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .info-icon {
+            font-size: 1.1rem;
+            min-width: 24px;
+        }
+
+        /* Content List */
+        .activity-block {
+            margin-bottom: 16px;
+        }
+
+        .activity-block h3 {
+            font-size: 1rem;
+            color: var(--accent);
+            margin-bottom: 6px;
+        }
+
+        .activity-block ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .activity-block li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        .activity-block li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Drink Menu Mock */
+        .menu-box {
+            background: #fafafa;
+            border: 1px dashed #ccc;
+            border-radius: 10px;
+            padding: 16px;
+            margin-top: 10px;
+        }
+
+        .menu-title {
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        /* Mystic Event Card */
+        .mystic-card {
+            background: linear-gradient(135deg, #10002b 0%, #240046 50%, #3c096c 100%);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .mystic-card .section-title {
+            color: var(--mystic-gold);
+            border-bottom-color: rgba(255, 215, 0, 0.2);
+        }
+
+        .mystic-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .silhouette-box {
+            width: 100px;
+            height: 120px;
+            min-width: 100px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--mystic-gold);
+            border-radius: 50% 50% 0 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            position: relative;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+        }
+
+        /* Simple Silhouette SVG Placeholder */
+        .silhouette-svg {
+            width: 70px;
+            height: 90px;
+            fill: #10002b;
+            filter: drop-shadow(0px 0px 4px var(--mystic-gold));
+        }
+
+        .mystic-text {
+            font-size: 0.95rem;
+        }
+
+        .mystic-text h4 {
+            color: var(--mystic-gold);
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+        }
+
+        .astro-symbols {
+            position: absolute;
+            right: -10px;
+            bottom: -10px;
+            font-size: 5rem;
+            opacity: 0.08;
+            user-select: none;
+            color: #fff;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- 1. 封面 -->
+    <div class="card cover">
+        <span class="tag">EVENT GUIDE</span>
+        <h1>數產園遊會！行前手冊</h1>
+        <p class="subtitle">放鬆、同樂與交流的午後時光</p>
+    </div>
+
+    <!-- 2, 3, 4. 時間與集合資訊 -->
+    <div class="card">
+        <div class="section-title">📍 活動資訊與集合</div>
+        <div class="info-grid">
+            <div class="info-item">
+                <span class="info-icon">📅</span>
+                <div><strong>日期：</strong>2026 年 8 月 28 日 (五)</div>
+            </div>
+            <div class="info-item">
+                <span class="info-icon">⏰</span>
+                <div><strong>時間：</strong>14:00 - 17:00（請直接至店裡集合）</div>
+            </div>
+            <div class="info-item">
+                <span class="info-icon">🏢</span>
+                <div><strong>地點：</strong>Ahhh Pickleball Social Hub</div>
+            </div>
+            <div class="info-item">
+                <span class="info-icon">🗺️</span>
+                <div><strong>地址：</strong>100 臺北市中正區梅花里杭州北路 26 號 1 樓</div>
+            </div>
+            <div class="info-item">
+                <span class="info-icon">🚇</span>
+                <div><strong>交通：</strong>捷運善導寺站 6 號出口，步行約 5 分鐘</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. 活動內容與外燴 -->
+    <div class="card">
+        <div class="section-title">🎉 活動內容：自由為上！！！</div>
+        
+        <div class="activity-block">
+            <h3>🏓 匹克球對戰</h3>
+            <ul>
+                <li>現場將先統計想體驗匹克球的人員，並進行自由分組競賽。</li>
+            </ul>
+        </div>
+
+        <div class="activity-block">
+            <h3>🎲 休憩區桌遊</h3>
+            <ul>
+                <li><strong>派對遊戲：</strong>瞎掰王 / 籤籤入扣</li>
+                <li><strong>陣營遊戲：</strong>機密代碼 / 忍者之夜</li>
+            </ul>
+        </div>
+
+        <div class="activity-block">
+            <h3>🍱 外燴與點心</h3>
+            <ul>
+                <li>炙燒明太子飯糰</li>
+                <li>蛋白霜檸檬塔</li>
+                <li>紅豆雪莓娘 <em style="font-size: 0.85rem; color: #666;">（蛋奶過敏者可食用）</em></li>
+            </ul>
+        </div>
+
+        <!-- 酒水菜單區 -->
+        <div class="menu-box">
+            <div class="menu-title">🍸 場地酒水選單 (預算上限 $6,600)</div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">
+                ※ 現場酒水菜單資訊擷取自官方 IG 貼文：
+            </p>
+            <div style="font-size: 0.9rem; background: #fff; padding: 10px; border-radius: 6px; border: 1px solid #eee;">
+                <strong>預設精選調酒／飲品：</strong>
+                <ul style="padding-left: 20px; margin-top: 5px; color: #444;">
+                    <li>Ahhh! 特調系列（示意圖案／請參閱 IG 螢幕名稱）</li>
+                    <li>經典無酒精／低酒精特飲</li>
+                    <li>現場依價目表點選（單價約 $250–$400 / 杯，扣抵總額 $6,600）</li>
+                </ul>
+                <div style="margin-top: 8px; font-size: 0.8rem;">
+                    🔗 <a href="https://www.instagram.com/p/Daj-PCcgYvJ/?img_index=2&igsh=Y2FnZHM3NGQ2a290&igsi=Y2FnZHM3NGQ2a290" target="_blank" style="color: var(--primary);">點此查看 IG 官方菜單照片與價位</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. 秘密活動：神秘嘉賓降臨 -->
+    <div class="card mystic-card">
+        <div class="astro-symbols">🔮✨🌙</div>
+        <div class="section-title">🔮 秘密企劃：神秘客降臨</div>
+        
+        <div class="mystic-content">
+            <!-- 剪影視覺設計 -->
+            <div class="silhouette-box">
+                <svg class="silhouette-svg" viewBox="0 0 100 100">
+                    <!-- 頭部與肩膀剪影 -->
+                    <circle cx="50" cy="35" r="20" />
+                    <path d="M 10 90 Q 50 55 90 90 Z" />
+                </svg>
+            </div>
+            
+            <div class="mystic-text">
+                <h4>星盤與命運的交會...</h4>
+                <p>當天的特別時段，將會有神秘人物親臨現場！</p>
+                <p style="margin-top: 6px; font-size: 0.85rem; color: #d0c7ff;">
+                    ✨ 結合占卜、塔羅與星盤解密<br>
+                    ✨ 現場為你揭開近期職場與生活運勢
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. 攜帶物品與注意事項 -->
+    <div class="card">
+        <div class="section-title">🎒 行前準備與攜帶物品</div>
+        <div class="activity-block">
+            <h3>👟 運動夥伴請準備</h3>
+            <ul>
+                <li><strong>服裝：</strong>一套舒適、好穿且方便運動的衣服。</li>
+                <li><strong>鞋款：</strong>合適且安全的運動鞋。</li>
+            </ul>
+        </div>
+        <div class="activity-block">
+            <h3>💖 必備三「心」裝備</h3>
+            <ul>
+                <li>一顆<strong>愉快的心</strong> 😄</li>
+                <li>一顆<strong>放鬆的心</strong> 🧘</li>
+                <li>一顆<strong>活潑的心</strong> 🎉</li>
+            </ul>
+        </div>
+        <p style="font-size: 0.95rem; color: var(--text-main); margin-top: 10px; background: #eef2f5; padding: 12px; border-radius: 8px;">
+            帶著滿滿的好心情來到場地，一起玩遊戲、享用美食外燴、放鬆交流吧！
+        </p>
+    </div>
+
+    <div class="footer">
+        數產團隊 敬啟 • 期待當天與大家同樂！
+    </div>
+
+</div>
+
+</body>
+</html>
